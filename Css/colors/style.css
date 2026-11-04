@@ -1,0 +1,75 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 90vw;
+    height: 70vh;
+}
+
+/* nav bar styling */
+
+.mainnav {
+    width: 100vw;
+    height: 100px;
+
+    /* background-color: purple; */
+    border-bottom: 2px solid;
+}
+
+/* leftnav */
+
+.leftnav {
+    padding-top: 20px;
+    width: 50vw;
+    height: 100%;
+
+    /* background-color: blue; */
+
+    display: inline-block;
+}
+
+/* rightnav */
+
+.rightnav {
+    width: 49.5vw;
+
+    /* background-color: yellow; */
+
+    display: inline-block;
+}
+
+.rightnav ul {
+    padding-left: 150px;
+}
+
+.rightnav ul li {
+    display: inline-block;
+    list-style: none;
+    margin: 0px 25px;
+}
+img{
+    width: 70px;
+    height: 70px;
+}
+.container
+{
+    width: 100vw;
+    height: 130vh;
+    border: 2px solid;
+    position:absolute;
+    overflow: visible;
+    border: solid;
+   background-size: cover;
+  align-items: top;
+   background-color: beige;
+   background-repeat: no-repeat;
+   display: flex;
+}
+.container img{
+    width: 600px;
+    height:500px;
+}

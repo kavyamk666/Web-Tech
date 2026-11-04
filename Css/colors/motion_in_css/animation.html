@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *
+        {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+            
+        }
+        .mainbox
+        {
+           height: 400px;
+           width: 500px;
+           border: 2px solid;
+           justify-self: center;
+           justify-self: center;
+           
+        }
+        body
+        {
+            height: 100vh;
+            width: 100vw;
+            justify-content: center;
+            align-items: center;
+            
+            
+        }
+        .childbox
+        {
+            width: 100px;
+            height: 100px;
+            background-color: brown;
+            color: aliceblue;
+            animation-name: superman;
+            animation-duration: 1s;
+
+            animation-timing-function: ease-in;
+            animation-timing-function: ease-in;
+            animation-timing-function: ease-out;
+            animation-timing-function: ease-in-out;
+            /* animation-delay: 3s; */
+
+            animation-iteration-count: 3;
+            animation-iteration-count: infinite;
+
+
+            animation-direction: normal;
+            animation-direction: reverse;
+            animation-direction: alternate;
+            animation-direction: alternate-reverse;
+
+            animation-fill-mode: backwards;
+            animation-fill-mode: both;
+            animation-fill-mode: forwards;
+            animation-fill-mode: none;
+
+        }
+        @keyframes superman {
+            /* from{
+                transform: translate(0px,0px);
+
+            }
+            to{
+                transform: translate(400px,0px);
+
+            } */
+            0%
+            {
+                transform: translate(0px,0px);
+                background-color: brown;
+            }
+            25%
+            {
+                transform: translate(400px,0px);
+                background-color: chartreuse;
+            }
+            50%
+            {
+                transform: translate(400px,300px);
+                background-color: darkkhaki;
+            }
+            75%
+            {
+                transform: translate(0px,300px);
+                background-color: darkblue;
+            }
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="mainbox">
+        <div class="childbox" >
+            <h1>box1</h1>
+        </div>
+    </div>
+</body>
+</html>

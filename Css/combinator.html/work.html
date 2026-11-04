@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .main h1{
+        background-color: blue;
+    }
+    .main p{
+        background-color: blue;
+    }
+    .main>h1{
+        background-color: blue;
+    }
+    h1+h2{
+        background-color: blue;
+    }
+    h1~h2
+    {
+        background-color: blue;
+    }
+</style>
+<body>
+    <fieldset>
+    <h1>Descendant Combinator</h1>
+    <div class="main">
+        <h1>child</h1>
+        <h1>child</h1>
+        <ul>
+            <li><p>Descendant</p></li>
+        </ul>
+
+    </div>
+    </fieldset>
+    <fieldset>
+    <h1>Child selector</h1>
+    <div class="main">
+        <h1>child</h1>
+        <h1>child</h1>
+       <ul>
+        <li>Descendant</li>
+       </ul>
+    </div>
+    </fieldset>
+    <fieldset>
+    <h1>Adjacent sibling combinator</h1>
+    <h2>first sibling after heading</h2>
+    <h2>second sibling after heading</h2>
+    </fieldset>
+    <fieldset>
+    <h1>General sibling combinator</h1>
+    <h2>first sibling after heading</h2>
+    <h2>second sibling after heading</h2>
+    </fieldset>
+    
+
+</body>
+</html>

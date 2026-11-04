@@ -1,0 +1,28 @@
+#box
+{
+    height: 1050px;
+    width: 1050px;
+    border: solid;
+
+    background-color: bisque;
+
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxp3ymZrSZkGNO4PcytomDrD-p-b6HUSDjUkljT73wQw&s=10");
+    background-repeat: no-repeat;
+
+    background-position-x: center;
+
+    background-position-y: center;
+
+    background-position: center center;
+
+    background-size: cover;
+
+
+}
+body
+{
+    background: url(" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZNxEmHn-t0keQhfuEC_bxxz9dQPv9teND7s27t3W7tA&s=10") no-repeat;
+    background-size: cover;
+    color: aliceblue;
+    background-attachment: fixed;
+}

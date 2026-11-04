@@ -1,0 +1,44 @@
+#box
+{
+    height: 400px;
+    width: 400px;
+    border-width: 2px;
+
+    border-style: dotted;
+
+    border-color: blue;
+
+    border: 2px dashed crimson;
+
+    border-top: 5px dotted papayawhip;
+    border-bottom: 2px double palevioletred;
+    border-right: 7px dashed red;
+    border-left: 4px groove green;
+
+}
+#box2
+{
+    height: 400px;
+    width: 400px;
+    border: 5px solid purple;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 30px;
+    border-bottom-left-radius: 40px;
+
+    border-radius: 10px 20px 30px 40px;
+
+    border-radius: 10px  20px 30px;
+    
+    border-radius: 10px 20px;
+
+    border-radius: 10px;
+
+
+}
+table
+{
+    
+    border-spacing: 50px;
+    
+}

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid Layout</title>
+    <style>
+        * {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 10px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 6px;
+}
+
+.box {
+    background-color: #54264f;
+    color: white;
+    height: 75px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 3px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    justify-content: center;
+    align-content: center;
+    
+}
+
+/* Column spans */
+
+.span2 {
+    grid-column: span 2;
+}
+
+.span3 {
+    grid-column: span 3;
+}
+
+.span4 {
+    grid-column: span 4;
+}
+
+.span5 {
+    grid-column: span 5;
+}
+
+.span6 {
+    grid-column: span 6;
+}
+
+.span7 {
+    grid-column: span 7;
+}
+
+.span8 {
+    grid-column: span 8;
+}
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Row 1 -->
+        <div class="box">one</div>
+        <div class="box">one</div>
+        <div class="box">one</div>
+        <div class="box">one</div>
+        <div class="box">one</div>
+        <div class="box">one</div>
+        <div class="box">one</div>
+        <div class="box">one</div>
+        <div class="box">one</div>
+        <div class="box">one</div>
+        <div class="box">one</div>
+        <div class="box">one</div>
+
+        <!-- Row 2 -->
+        <div class="box span2">two</div>
+        <div class="box span2">two</div>
+        <div class="box span2">two</div>
+        <div class="box span2">two</div>
+        <div class="box span2">two</div>
+        <div class="box span2">two</div>
+
+        <!-- Row 3 -->
+        <div class="box span3">three</div>
+        <div class="box span3">three</div>
+        <div class="box span3">three</div>
+        <div class="box span3">three</div>
+
+        <!-- Row 4 -->
+        <div class="box span3">one-fourth</div>
+        <div class="box span3">one-fourth</div>
+        <div class="box span6">one-half</div>
+
+        <!-- Row 5 -->
+        <div class="box span4">four</div>
+        <div class="box span4">four</div>
+        <div class="box span4">four</div>
+
+        <!-- Row 6 -->
+        <div class="box span4">one-third</div>
+        <div class="box span8">two-thirds</div>
+
+        <!-- Row 7 -->
+        <div class="box span5">five</div>
+        <div class="box span7">seven</div>
+
+        <!-- Row 8 -->
+        <div class="box span6">six</div>
+        <div class="box span6">six</div>
+
+        <!-- Row 9 -->
+        <div class="box span7">seven</div>
+        <div class="box span5">five</div>
+
+        <!-- Row 10 -->
+        <div class="box span8">eight</div>
+        <div class="box span4">four</div>
+
+    </div>
+
+</body>
+</html>
+</body>
+</html>

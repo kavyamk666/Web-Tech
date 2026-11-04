@@ -1,0 +1,19 @@
+p
+{
+    color: blue;
+    text-align: right;
+    text-transform: capitalize;
+    text-decoration-line: underline;
+    text-decoration-style: double
+    text-wrap:wrap;
+    letter-spacing:1px;
+    word-spacing:3px;
+    text-decoration-color:black;
+    text-shadow:2px 2px 3px blue;
+}
+
+h1{
+    text-align: center;
+    text-shadow: 2px 2px 3px black;
+    
+}
