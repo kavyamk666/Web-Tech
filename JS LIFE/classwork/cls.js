@@ -1,0 +1,9 @@
+let m1=number(window.prompt("enter subject1 marks"));
+let m2=number(window.prompt("enter subject2 marks"));
+let m3=number(window.prompt("enter subject3 marks"));
+let m4=number(window.prompt("enter subject4 marks"));
+let m5=number(window.prompt("enter subject5 marks"));
+let total=number(m1)+number(m2)+number(m3)+number(m4)+number(m5)
+let percentage=(total/500)*100;
+window.alert("total marks="+total)
+window.alert("percentage="+percentage + "%")
